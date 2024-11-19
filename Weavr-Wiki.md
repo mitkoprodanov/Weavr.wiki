@@ -2,7 +2,7 @@ Welcome to the Weavr Wiki!
 
 This is a procedural planet mesh generator under Unity. It is just a quick tech demo for myself and I hope others might enjoy it too.
 
-In the **SampleScene **scene you can find a **WeaverObject **entity.
+In the **SampleScene** scene you can find a **WeaverObject** entity.
 By selecting it you can see the main components in the Editor's Inspector panel.
 
 The **GeodesicSphere component** creates and holds the mesh information of a tessellated sphere based on a [geodesic polyhedron](https://en.wikipedia.org/wiki/Geodesic_polyhedron).
